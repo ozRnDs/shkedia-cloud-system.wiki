@@ -3,8 +3,8 @@ The project is designed to be as low cost as possible, yet horizontally scalable
 The sync communication between the services is Restful API. Async pipelines and communication, for the AI sub-system, will be based on messaging system (like AWS's SQS, GCP's Pub/Sub or other message broker system like RabbitMQ).
 
 # System Archtecture
-## Basic System Diagram
-`<object data="/static/img/Infograph%20-%20System%20Design.svg" class="img-fluid" style="background-color: white"></object>`
+## [Basic System Diagram](https://www.project-shkedia.com/static/img/Infograph%20-%20System%20Design.svg)
+
 ## Self Developed Components
 1. Nginx - Encrypts all the communication between the components and the users. In the future we will consider to encrypt all communications between the components.
 1. [Authentication Service](https://github.com/ozRnDs/shkedia-photo-auth-service) - FastAPI component that handles the user authentication for the entire syste. Communicates with the Postgres DB (Authentication tables only)
