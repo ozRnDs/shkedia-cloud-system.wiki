@@ -4,8 +4,7 @@ The sync communication between the services is Restful API. Async pipelines and 
 
 # System Archtecture
 ## Basic System Diagram
-![](www.project-shkedia.com/static/img/Infograph%20-%20System%20Design.svg)
-
+`<object data="/static/img/Infograph%20-%20System%20Design.svg" class="img-fluid" style="background-color: white"></object>`
 ## Self Developed Components
 1. Nginx - Encrypts all the communication between the components and the users. In the future we will consider to encrypt all communications between the components.
 1. [Authentication Service](https://github.com/ozRnDs/shkedia-photo-auth-service) - FastAPI component that handles the user authentication for the entire syste. Communicates with the Postgres DB (Authentication tables only)
